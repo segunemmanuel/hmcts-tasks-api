@@ -1,0 +1,42 @@
+### Maven build output ###
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+### IntelliJ / IDEs ###
+.idea/
+*.iml
+out/
+*.ipr
+*.iws
+
+### Logs ###
+logs/
+*.log
+
+### OS files ###
+.DS_Store
+Thumbs.db
+
+### Spring Boot sensitive configs ###
+# Ignore local configuration overrides
+application-*.yml
+application-*.properties
+
+### Cache / temp ###
+*.swp
+*.tmp
+*.bak
+
+### Java ###
+*.class
+
+### Test coverage / reports ###
+/jacoco.exec
+/test-output/
+/surefire-reports/
+/failsafe-reports/
+
+### Environment files ###
+.env
+.env.local
